@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- **Korean month starts (stream 5), Joseon:** 33 month starts corrected from the day records of the Joseon Annals (lunar date and sexagenary day of each day entry): 27 months between the 5th month of 1522 and the 11th month of 1524, which were 1 or 2 days late, and 1462-11, 1495-07, 1583-05, 1588-03, 1588-04 and 1661-12, which were 1 day off. In each of them the Annals' first day is the day of the computed conjunction at Seoul.
+
 ## [0.2.12] - 2026-08-03
 
 ### Fixed
